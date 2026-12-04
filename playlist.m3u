@@ -2,11 +2,15 @@
 # ==========================================
 # Playlist Name    : Farabi VOD Collection
 # Developer        : FARABI
-# Last Updated     : 04-Dec-2026 08:28:27 PM (+06)
+# Last Updated     : 04-Dec-2026 08:44:16 PM (+06)
 # Active Subdomain : tdfgv
-# Total Unique VOD : 21249
-# Dupes Removed    : 11742
+# Total Unique VOD : 21250
+# Dupes Removed    : 11743
 # ==========================================
+
+#EXTINF:-1 tvg-logo="https://image-proxy.usergamil15.workers.dev/?url=https://tdfgv.b-cdn.net/upload/photos/2026/10/DeSu7.jpg" group-title="VOD;My Collection", DeSu7 (2026) Bengali WEB-DL 1080P
+#EXTVLCOPT:http-referrer=https://fibwatch.art/
+https://tdfgv.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]DeSu7.(2026).Bengali.1080p.mkv
 
 #EXTINF:-1 tvg-logo="https://image-proxy.usergamil15.workers.dev/?url=https://tdfgv.b-cdn.net/upload/photos/2025/06/Bachelor.Point.S05.jpg" group-title="VOD;My Collection", Bachelor Point S05EP135-140 BongoBD WEB-DL 1080P
 #EXTVLCOPT:http-referrer=https://fibwatch.art/
@@ -47,6 +51,9 @@ https://tdfgv.b-cdn.net/s3/upload/videos/2026/09/[Fibwatch.Com]Bachelor.Point.S0
 #EXTINF:-1 tvg-logo="https://image-proxy.usergamil15.workers.dev/?url=https://tdfgv.b-cdn.net/upload/photos/2025/06/Bachelor.Point.S05.jpg" group-title="VOD;My Collection", Bachelor Point S05E105-112 BongoBD WEB-DL 1080P
 #EXTVLCOPT:http-referrer=https://fibwatch.art/
 https://tdfgv.b-cdn.net/s3/upload/videos/2026/08/[Fibwatch.Com]Bachelor.Point.S05E105-112.1080p.n.mkv
+
+#EXTINF:-1 tvg-logo="https://image-proxy.usergamil15.workers.dev/?url=http://172.16.50.10/DHAKA-FLIX-10/WWE%20%26%20AEW%20Wrestling/WWE%20Wrestling/%282026%29%20PPV/WWE%20Survivor%20Series-WarGames%20%2828-11-2026%29%20720p/000.jpg" group-title="VOD;My Collection", wwe survivor series 2026
+http://172.16.50.10/DHAKA-FLIX-10/WWE%20%26%20AEW%20Wrestling/WWE%20Wrestling/%282026%29%20PPV/WWE%20Survivor%20Series-WarGames%20%2828-11-2026%29%20720p/WWE.Survivor.Series.WarGames.2026.PPV.720p.WEB.x264-SSRm.mkv
 
 #EXTINF:-1 tvg-logo="https://image-proxy.usergamil15.workers.dev/?url=https://tdfgv.b-cdn.net/upload/photos/2026/01/gopal.bhar.jpg" group-title="VOD;Fibwatch Movie", Gopal Bhar S13E1311 | Fibwatch Movie
 #EXTVLCOPT:http-referrer=https://fibwatch.art/
@@ -1103,10 +1110,6 @@ https://tdfgv.b-cdn.net/s3/upload/videos/2026/10/[Fibwatch.Com]The.Invite.(2026)
 #EXTINF:-1 tvg-logo="https://image-proxy.usergamil15.workers.dev/?url=https://tdfgv.b-cdn.net/upload/photos/2026/10/Chaar.Yaar.jpg" group-title="VOD;Fibwatch Movie", Chaar Yaar (2026) S01 Hindi 1080P | Fibwatch Movie
 #EXTVLCOPT:http-referrer=https://fibwatch.art/
 https://tdfgv.b-cdn.net/s3/upload/videos/2026/10/[Fibwatch.Com]Chaar.Yaar.(2026).S01.Hindi.1080P.mkv
-
-#EXTINF:-1 tvg-logo="https://image-proxy.usergamil15.workers.dev/?url=https://tdfgv.b-cdn.net/upload/photos/2026/10/DeSu7.jpg" group-title="VOD;Fibwatch Movie", DeSu7 (2026) Bengali HDTS 1080P | Fibwatch Movie
-#EXTVLCOPT:http-referrer=https://fibwatch.art/
-https://tdfgv.b-cdn.net/s3/upload/videos/2026/10/[Fibwatch.Com]DeSu7.(2026).Bengali.HDTS.1080P.mkv
 
 #EXTINF:-1 tvg-logo="https://image-proxy.usergamil15.workers.dev/?url=https://tdfgv.b-cdn.net/upload/photos/2026/10/The.Legend.of.Hanuman.%282026%29.S07.jpg" group-title="VOD;Fibwatch Movie", The Legend of Hanuman (2026) S07 Dual 1080p | Fibwatch Movie
 #EXTVLCOPT:http-referrer=https://fibwatch.art/
