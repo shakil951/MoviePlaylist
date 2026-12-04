@@ -15,7 +15,7 @@ LAST_DOMAIN_FILE = "last_domain.txt"
 DEFAULT_FALLBACK_SUBDOMAIN = "krtyh"
 
 # সঠিক এক্সটার্নাল প্লেলিস্ট লিংক
-EXTERNAL_PLAYLIST_URL = "https://raw.githubusercontent.com/sm-monirulislam/SM-Movie-Hup-Auto-Update/refs/heads/main/All_movie.m3u"
+EXTERNAL_PLAYLIST_URL = "https://raw.githubusercontent.com/shakil159951/vod-list/refs/heads/main/playlist.m3u"
 
 # আপনার নতুন ইমেজ প্রক্সি ওয়ার্কার লিংক
 IMAGE_PROXY_BASE = "https://image-proxy.usergamil15.workers.dev/?url="
