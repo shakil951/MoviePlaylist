@@ -2,11 +2,15 @@
 # ==========================================
 # Playlist Name    : Farabi VOD Collection
 # Developer        : FARABI
-# Last Updated     : 07-Dec-2026 06:01:16 PM (+06)
+# Last Updated     : 07-Dec-2026 06:48:42 PM (+06)
 # Active Subdomain : dwertg
 # Total Unique VOD : 21250
-# Dupes Removed    : 11743
+# Dupes Removed    : 11744
 # ==========================================
+
+#EXTINF:-1 tvg-logo="https://image-proxy.usergamil15.workers.dev/?url=https://dwertg.b-cdn.net/upload/photos/2026/10/Pyar.Kiya.To.Darna.Kya.Bangla.jpg" group-title="VOD;Fibwatch Movie", Pyar Kiya To Darna Kya (2026) Bengali Dubbed 1080p | Fibwatch Movie
+#EXTVLCOPT:http-referrer=https://fibwatch.art/
+https://dwertg.b-cdn.net/s3/upload/videos/2026/10/[Fibwatch.Com]Pyar.Kiya.To.Darna.Kya.(2026).Bengali.Dubbed.1080p.mkv
 
 #EXTINF:-1 tvg-logo="https://image-proxy.usergamil15.workers.dev/?url=https://dwertg.b-cdn.net/upload/photos/2026/10/DeSu7.jpg" group-title="VOD;My Collection", DeSu7 (2026) Bengali WEB-DL 1080P
 #EXTVLCOPT:http-referrer=https://fibwatch.art/
@@ -462,10 +466,6 @@ https://dwertg.b-cdn.net/s3/upload/videos/2026/10/[Fibwatch.Com]Gopal.Bhar.S13E1
 #EXTINF:-1 tvg-logo="https://image-proxy.usergamil15.workers.dev/?url=https://dwertg.b-cdn.net/upload/photos/2026/10/ghosts-of-war-hindi-dubbed.jpg" group-title="VOD;Fibwatch Movie", Ghosts of War (2020) Dual 1080p | Fibwatch Movie
 #EXTVLCOPT:http-referrer=https://fibwatch.art/
 https://dwertg.b-cdn.net/s3/upload/videos/2026/10/[Fibwatch.Com]Ghosts.of.War.(2020).Dual.1080p.mkv
-
-#EXTINF:-1 tvg-logo="https://image-proxy.usergamil15.workers.dev/?url=https://dwertg.b-cdn.net/upload/photos/2026/10/Pyar.Kiya.To.Darna.Kya.Bangla.jpg" group-title="VOD;Fibwatch Movie", Pyar Kiya To Darna Kya (2026) Bengali Dubbed 1080p | Fibwatch Movie
-#EXTVLCOPT:http-referrer=https://fibwatch.art/
-https://dwertg.b-cdn.net/s3/upload/videos/2026/10/[Fibwatch.Com]Pyar.Kiya.To.Darna.Kya.(2026).Bengali.Dubbed.1080p.mkv
 
 #EXTINF:-1 tvg-logo="https://image-proxy.usergamil15.workers.dev/?url=https://dwertg.b-cdn.net/upload/photos/2026/10/MTV.Roadies.%282026%29.S21.jpg" group-title="VOD;Fibwatch Movie", MTV Roadies (2026) S21E05 Hindi 1080p | Fibwatch Movie
 #EXTVLCOPT:http-referrer=https://fibwatch.art/
