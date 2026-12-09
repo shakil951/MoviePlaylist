@@ -2,15 +2,19 @@
 # ==========================================
 # Playlist Name    : Farabi VOD Collection
 # Developer        : FARABI
-# Last Updated     : 09-Dec-2026 09:01:50 PM (+06)
+# Last Updated     : 09-Dec-2026 09:10:33 PM (+06)
 # Active Subdomain : hertv
-# Total Unique VOD : 21250
+# Total Unique VOD : 21251
 # Dupes Removed    : 11744
 # ==========================================
 
 #EXTINF:-1 tvg-logo="https://image-proxy.usergamil15.workers.dev/?url=https://hertv.b-cdn.net/upload/photos/2026/10/Pyar.Kiya.To.Darna.Kya.Bangla.jpg" group-title="VOD;Fibwatch Movie", Pyar Kiya To Darna Kya (2026) Bengali Dubbed 1080p | Fibwatch Movie
 #EXTVLCOPT:http-referrer=https://fibwatch.art/
 https://hertv.b-cdn.net/s3/upload/videos/2026/10/[Fibwatch.Com]Pyar.Kiya.To.Darna.Kya.(2026).Bengali.Dubbed.1080p.mkv
+
+#EXTINF:-1 tvg-logo="https://image-proxy.usergamil15.workers.dev/?url=https://hertv.b-cdn.net/upload/photos/2025/08/When.I.Fly.Towards.You.(2023).S01.jpg" group-title="VOD;My Collection", When I Fly Towards You (2023)
+#EXTVLCOPT:http-referrer=https://fibwatch.art/
+https://hertv.b-cdn.net/s2/upload/videos/2025/08/[Fibwatch.Com]When.I.Fly.Towards.You.(2023).S01.Dual.Audio.[Hindi-Chiness].WEB-DL.720p.mkv
 
 #EXTINF:-1 tvg-logo="https://image-proxy.usergamil15.workers.dev/?url=https://hertv.b-cdn.net/upload/photos/2026/10/DeSu7.jpg" group-title="VOD;My Collection", DeSu7 (2026) Bengali WEB-DL 1080P
 #EXTVLCOPT:http-referrer=https://fibwatch.art/
