@@ -2,11 +2,27 @@
 # ==========================================
 # Playlist Name    : Farabi VOD Collection
 # Developer        : FARABI
-# Last Updated     : 31-Dec-2026 10:01:18 PM (+06)
+# Last Updated     : 31-Dec-2026 10:31:01 PM (+06)
 # Active Subdomain : kertyhgf
-# Total Unique VOD : 21251
+# Total Unique VOD : 21255
 # Dupes Removed    : 11744
 # ==========================================
+
+#EXTINF:-1 tvg-logo="https://image-proxy.usergamil15.workers.dev/?url=https://kertyhgf.b-cdn.net/upload/photos/2026/12/Avengers.Doomsday.jpg" group-title="VOD;Hindi Dubbed", Avengers: Doomsday (2026) Multi Audio V3 HDTC 1080P
+#EXTVLCOPT:http-referrer=https://fibwatch.art/
+https://kertyhgf.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]Avengers.Doomsday.Multi.Audio.V3.HDTC.1080p.mkv
+
+#EXTINF:-1 tvg-logo="https://image-proxy.usergamil15.workers.dev/?url=https://kertyhgf.b-cdn.net/upload/photos/2026/12/Dune.Part.Three.jpeg" group-title="VOD;Hindi Dubbed", Dune Part Three (2026) Hindi Dubbed HDTC 1080P
+#EXTVLCOPT:http-referrer=https://fibwatch.art/
+https://kertyhgf.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]Dune.Part.Three.(2026).Hindi.Dubbed.HDTC.1080p.mkv
+
+#EXTINF:-1 tvg-logo="https://image-proxy.usergamil15.workers.dev/?url=https://kertyhgf.b-cdn.net/upload/photos/2026/12/Dakatiya.Bashi.(2026).S01.jpg" group-title="VOD;Web Series", Dakatiya Bashi (2026) S01 Bengali Chorki WEB-DL 1080p
+#EXTVLCOPT:http-referrer=https://fibwatch.art/
+https://kertyhgf.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]Dakatiya.Bashi.(2026).S01.Bengali.1080p.mkv
+
+#EXTINF:-1 tvg-logo="https://image-proxy.usergamil15.workers.dev/?url=https://kertyhgf.b-cdn.net/upload/photos/2026/12/Pranvomra.jpg" group-title="VOD;Web Series", Pranvomra (2026) S01E03 Bengali iScreen WEB-DL 1080P
+#EXTVLCOPT:http-referrer=https://fibwatch.art/
+https://kertyhgf.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]Pranvomra.(2026).S01E03.Bengali.1080P.mkv
 
 #EXTINF:-1 tvg-logo="https://image-proxy.usergamil15.workers.dev/?url=https://kertyhgf.b-cdn.net/upload/photos/2026/10/Pyar.Kiya.To.Darna.Kya.Bangla.jpg" group-title="VOD;Fibwatch Movie", Pyar Kiya To Darna Kya (2026) Bengali Dubbed 1080p | Fibwatch Movie
 #EXTVLCOPT:http-referrer=https://fibwatch.art/
