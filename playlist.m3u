@@ -2,15 +2,15 @@
 # ==========================================
 # Playlist Name    : Farabi VOD Collection
 # Developer        : FARABI
-# Last Updated     : 01-Jan-2027 05:01:07 PM (+06)
+# Last Updated     : 01-Jan-2027 05:26:10 PM (+06)
 # Active Subdomain : jretyhg
 # Total Unique VOD : 21255
 # Dupes Removed    : 11744
 # ==========================================
 
-#EXTINF:-1 tvg-logo="https://image-proxy.usergamil15.workers.dev/?url=https://jretyhg.b-cdn.net/upload/photos/2026/12/Avengers.Doomsday.jpg" group-title="VOD;Hindi Dubbed", Avengers: Doomsday (2026) Multi Audio V3 HDTC 1080P
+#EXTINF:-1 tvg-logo="https://image-proxy.usergamil15.workers.dev/?url=https://jretyhg.b-cdn.net/upload/photos/2026/12/Avengers.Doomsday.jpg" group-title="VOD;Hindi Dubbed", Avengers: Doomsday (2026) Web-DL
 #EXTVLCOPT:http-referrer=https://fibwatch.art/
-https://jretyhg.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]Avengers.Doomsday.Multi.Audio.V3.HDTC.1080p.mkv
+https://jretyhg.b-cdn.net/s4/upload/videos/2027/01/[Fibwatch.Com]Avengers.Doomsday.(2026).Dual.Hindi.Line.WEBRip.1080p.mkv
 
 #EXTINF:-1 tvg-logo="https://image-proxy.usergamil15.workers.dev/?url=https://jretyhg.b-cdn.net/upload/photos/2026/12/Dune.Part.Three.jpeg" group-title="VOD;Hindi Dubbed", Dune Part Three (2026) Hindi Dubbed HDTC 1080P
 #EXTVLCOPT:http-referrer=https://fibwatch.art/
